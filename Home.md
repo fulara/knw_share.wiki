@@ -39,6 +39,7 @@ talk about Cargo.lock, depending on path deps, direct git deps. particular commi
 * [Casting](https://doc.rust-lang.org/book/casting-between-types.html) Mention that Rust does not like implicit conversion.
 ### Rust access management within project.
 File means module.  
+either private or pub. pub can be accessed by outside world. private can be accessed by this module and descendants.
 Single project compiles into single .o file in a nutshell.  
 ### Review error handling propagation.
 Review project on this repo, rust_err.
