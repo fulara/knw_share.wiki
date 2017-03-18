@@ -48,3 +48,5 @@ Review project on this repo, rust_err.
 ### Borrow checker.
 * Review project on this repo borrowck_2_strings.
 * Rust allows Either 1mut ref or multiple immutable refs.
+### rust csv.
+* Review project on this repo rust_csv
