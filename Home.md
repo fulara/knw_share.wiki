@@ -1,4 +1,16 @@
 # Rust
+Rust is a systems programming language that runs blazingly fast, prevents segfaults, and guarantees thread safety. 
+
+* zero-cost abstractions
+* move semantics
+* guaranteed memory safety
+* threads without data races
+* trait-based generics
+* pattern matching
+* type inference
+* minimal runtime
+* efficient C bindings
+
 ## Docs:
 * [crates.io](https://crates.io/)
 * [rust book](https://doc.rust-lang.org/book/). fyi: [book renderer](https://github.com/azerupi/mdBook) is written in rust. 
@@ -19,5 +31,12 @@ Rust by defaults builds everything statically.
 review project rust_deps on this repo.  
 Cargo of course supports things as: yanking version, handles multiple different version in one project, etc.  
 talk about Cargo.lock, depending on path deps, direct git deps. particular commit deps.
-
-
+### Rust type system.
+* [Structs](https://doc.rust-lang.org/book/structs.html)
+* [Enums](https://doc.rust-lang.org/book/enums.html) - mention errors
+* [Generics](https://doc.rust-lang.org/book/generics.html) - mention monomorfization
+* [Traits](https://doc.rust-lang.org/book/traits.html)
+* [Casting](https://doc.rust-lang.org/book/casting-between-types.html) Mention that Rust does not like implicit conversion.
+### Rust access management within project.
+File means module.  
+Single project compiles into single .o file in a nutshell.  
