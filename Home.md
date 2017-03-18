@@ -40,3 +40,5 @@ talk about Cargo.lock, depending on path deps, direct git deps. particular commi
 ### Rust access management within project.
 File means module.  
 Single project compiles into single .o file in a nutshell.  
+### Review error handling propagation.
+Review project on this repo, rust_err.
