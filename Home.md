@@ -50,3 +50,5 @@ Review project on this repo, rust_err.
 * Rust allows Either 1mut ref or multiple immutable refs.
 ### rust csv.
 * Review project on this repo rust_csv
+### slices.
+* Improvise.
