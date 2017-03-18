@@ -15,3 +15,6 @@ Cargo supports incremental build, using variable `CARGO_INCREMENTAL=1`
 Cargo supports conditional compilation. using `#[cfg[]]` e.g `#[cfg[test]]`  
 Cargo easy dependency management.
 #### cargo dependency management
+review project.
+Cargo of course supports things as: yanking version, handles multiple different version in one project, etc.
+
