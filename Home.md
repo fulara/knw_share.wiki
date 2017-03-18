@@ -11,6 +11,8 @@ Rust is a systems programming language that runs blazingly fast, prevents segfau
 * minimal runtime
 * efficient C bindings
 
+Mention: no gc, RAII based - 'Drop'. 
+
 ## Docs:
 * [crates.io](https://crates.io/)
 * [rust book](https://doc.rust-lang.org/book/). fyi: [book renderer](https://github.com/azerupi/mdBook) is written in rust. 
@@ -43,3 +45,6 @@ either private or pub. pub can be accessed by outside world. private can be acce
 Single project compiles into single .o file in a nutshell.  
 ### Review error handling propagation.
 Review project on this repo, rust_err.
+### Borrow checker.
+* Review project on this repo borrowck_2_strings.
+* Rust allows Either 1mut ref or multiple immutable refs.
