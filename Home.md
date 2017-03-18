@@ -1,4 +1,15 @@
 # Rust
-## 1) Installation.
-Download [rustup](https://www.rustup.rs/).
+## Docs:
+* [crates.io](https://crates.io/)
+* [rust book](https://doc.rust-lang.org/book/). fyi: book renderer is written in rust. 
+## Setup.
+### Downloading installation:
+Download [rustup](https://www.rustup.rs/).  
 Download [intellij community](https://www.jetbrains.com/idea/download/download-thanks.html?code=IIC) 
+Install plugin using `File -> Settings -> Plugins -> Rust`  
+### Toying aroung with cargo.
+Setup new project: `cargo new --bin hello_world`  
+run using `cargo run`  
+test using `cargo test`  
+Cargo supports incremental build, using variable `CARGO_INCREMENTAL=1`  
+Cargo supports conditional compilation. using `#[cfg[]]` e.g `#[cfg[test]`
