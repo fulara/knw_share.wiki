@@ -13,7 +13,8 @@ run using `cargo run`
 test using `cargo test`  
 Cargo supports incremental build, using variable `CARGO_INCREMENTAL=1`  
 Cargo supports conditional compilation. using `#[cfg[]]` e.g `#[cfg[test]]`  
-Cargo easy dependency management.
+Cargo easy dependency management.  
+Rust by defaults builds everything statically.  
 #### cargo dependency management
 review project rust_deps on this repo.  
 Cargo of course supports things as: yanking version, handles multiple different version in one project, etc.  
