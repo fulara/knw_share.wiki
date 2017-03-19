@@ -19,6 +19,7 @@ Mention: no gc, RAII based - 'Drop'.
 ## Setup.
 ### Downloading installation:
 Download [rustup](https://www.rustup.rs/).  
+install rust docs for idea: `rustup component add rust-docs`
 Download [intellij community](https://www.jetbrains.com/idea/download/download-thanks.html?code=IIC) 
 Install plugin using `File -> Settings -> Plugins -> Rust`  
 ### Toying aroung with cargo.
