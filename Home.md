@@ -56,5 +56,5 @@ Review project on this repo, rust_err.
 ### slices.
 * Improvise.  
 
-##topic to talk about: 
+## topic to talk about: 
 map, String how is it solved in c++ and how in Rust. querying by "abc" but map have String.
