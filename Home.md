@@ -54,4 +54,7 @@ Review project on this repo, rust_err.
 ### testing
 * review test projects. mention possibility of filtering, show in ide.
 ### slices.
-* Improvise.
+* Improvise.  
+
+##topic to talk about: 
+map, String how is it solved in c++ and how in Rust. querying by "abc" but map have String.
