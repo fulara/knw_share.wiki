@@ -58,3 +58,31 @@ Review project on this repo, rust_err.
 
 ## topic to talk about: 
 map, String how is it solved in c++ and how in Rust. querying by "abc" but map have String.
+
+```
+fn select_faces_which_exist_only_once(tr: &Triangulation3,
+                                      indices: &[T4Index])
+                                      -> Vec<((N3Index, N3Index, N3Index), Option<T4Index>)> {
+    let mut face_counter = HashMap::new();
+
+    for index in indices {
+        let tetra: &Tetrahedron = &tr.elements()[index.0];
+
+        for (index, face) in tetra.faces_as_indices_tuples().iter().enumerate() {
+            let mut entry = &mut (*face_counter.entry(sort_3(face.0, face.1, face.2))
+                                       .or_insert((tetra.get_neighbor_from_index(index), 0)));
+            (*entry).1 += 1;
+        }
+    }
+
+    face_counter.iter()
+        .filter(|&(k, v)| (*v).1 == 1)
+        .map(|(k, v)| (*k, v.0))
+        .collect::<Vec<_>>()
+}
+```
+```
+for (index, &((f1, f2, f3), neighbor)) in faces_with_neighbors.iter().enumerate() {
+        let new_tetra
+    }
+```
