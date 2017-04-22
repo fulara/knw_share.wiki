@@ -85,4 +85,6 @@ fn select_faces_which_exist_only_once(tr: &Triangulation3,
 for (index, &((f1, f2, f3), neighbor)) in faces_with_neighbors.iter().enumerate() {
         let new_tetra
     }
-```
+```  
+Tuples, how easy to use they are.  
+pattern matching + tuples + unpack
