@@ -87,4 +87,5 @@ for (index, &((f1, f2, f3), neighbor)) in faces_with_neighbors.iter().enumerate(
     }
 ```  
 Tuples, how easy to use they are.  
-pattern matching + tuples + unpack
+pattern matching + tuples + unpack  
+print
