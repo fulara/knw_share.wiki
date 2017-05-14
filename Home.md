@@ -56,8 +56,9 @@ Review project on this repo, rust_err.
 ### slices.
 * Improvise.  
 ### threading.
-[book](https://doc.rust-lang.org/book/concurrency.html)
-Sync and Send traits.
+[book](https://doc.rust-lang.org/book/concurrency.html)  
+Sync and Send traits, they are autoimplemeneted.  
+Rc has disabled Sync/Send.  
 check out example rust_threading.
 
 ## topic to talk about: 
