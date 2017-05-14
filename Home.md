@@ -55,6 +55,10 @@ Review project on this repo, rust_err.
 * review test projects. mention possibility of filtering, show in ide.
 ### slices.
 * Improvise.  
+### threading.
+[book](https://doc.rust-lang.org/book/concurrency.html)
+Sync and Send traits.
+check out example rust_threading.
 
 ## topic to talk about: 
 map, String how is it solved in c++ and how in Rust. querying by "abc" but map have String.
