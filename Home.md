@@ -61,6 +61,9 @@ Sync and Send traits, they are autoimplemeneted.
 Rc has disabled Sync/Send.  
 check out example rust_threading.
 
+### slightly about IDE
+there is Racer - finally!, there is RLS. intellij ships its own.
+
 ## topic to talk about: 
 map, String how is it solved in c++ and how in Rust. querying by "abc" but map have String.
 
